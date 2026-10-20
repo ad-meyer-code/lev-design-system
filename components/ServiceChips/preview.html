@@ -1,0 +1,18 @@
+<!-- @dsCard group="Components" height=260 subtitle="Filled, active, outlined, reversed on navy" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ServiceChips — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  var sec = { marginBottom: 16 };
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: sec }, h(L.ServiceChips, { variant: 'royal' })),
+    h('div', { style: sec }, h(L.ServiceChips, { items: ['Pediatric Care', 'Adult Primary Care', "Women's Health"], activeIndex: 1, variant: 'sky' })),
+    h('div', { style: { marginBottom: 16, background: 'var(--lev-navy)', padding: 16, borderRadius: 10 } }, h(L.ServiceChips, { items: ['Pediatric Care', 'Adult Primary Care', "Women's Health"], activeIndex: 0, variant: 'sky' })),
+    h('div', { style: sec }, h(L.ServiceChips, { items: ['Physical exams', 'Camp & sports forms', 'Immunization review'], variant: 'outline' }))
+  ));
+</script>
+</body>
+</html>

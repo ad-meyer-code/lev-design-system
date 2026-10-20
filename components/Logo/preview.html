@@ -1,0 +1,23 @@
+<!-- @dsCard group="Brand" height=420 subtitle="The 9 lockups with files and 4 marks, each on the ground it is built for" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Logo — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  var line = '1px solid rgba(9,31,62,.14)';
+  var tiles = [
+    ['primary', '#fff', 150, line], ['black', '#fff', 150, line], ['white', '#000', 150], ['navy', 'var(--lev-navy)', 150],
+    ['wh-primary', '#fff', 150, line], ['wh-light', '#fff', 150, line], ['wh-deep', '#fff', 150, line], ['wh-figure', '#fff', 150, line], ['wh-figure-light', 'var(--lev-wh-magenta-d)', 150],
+    ['mark', '#fff', 56, line], ['mark-reversed', 'var(--lev-navy)', 56], ['mark-womens', '#fff', 56, line], ['mark-womens-figure', '#fff', 56, line]
+  ];
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: 10 } },
+    tiles.map(function (t) {
+      return h('div', { key: t[0], title: t[0], style: { background: t[1], border: t[3] || 'none', borderRadius: 10, padding: 16, minHeight: 90, display: 'flex', alignItems: 'center', justifyContent: 'center' } },
+        h(L.Logo, { variant: t[0], assetsPath: '../../assets/', width: t[2] }));
+    })
+  ));
+</script>
+</body>
+</html>

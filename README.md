@@ -1,76 +1,122 @@
 # Lev Family Health — Design System
 
-A design-system bundle for **claude.ai/design**, and the versioned source of truth for Lev's
-visual identity.
+The versioned source of truth for Lev's visual identity. Mirrors the **Lev Family Health
+Design System** in Claude Design, which is where day-to-day design work happens.
 
-Open `reference/index.html` in a browser for the whole system on one page.
+Colour and logo values come from the master vector file (`assets/source/Lev-logos-master.ai`,
+1 Jul 2026), which is the authority. Type, scale, spacing and component patterns are measured
+off the produced ad library.
 
-Colour and logo values are read from the master vector file (`Lev logos.ai`, 1 Jul 2026) — that
-file is the authority. Type, scale, spacing and component patterns are measured off the
-Ready Ads library. Fonts are licensed to JAM.
+Compiled by JAM Strategic Communications. Last synced from Claude Design: **20 Oct 2026**.
 
-Compiled August 2026 · JAM Strategic Communications.
+Open `reference/index.html` for the whole system on one page.
 
 ---
 
 ## What's in here
 
 ```
-tokens.css                        canonical token source — colour, type, spacing, radii, layout
-foundations/color.html            palette, sub-brand grounds, pairing rules
-foundations/typography.html       Martina Plantijn + Graphik, full scale
-foundations/logo.html             nine lockups, four marks, clear space, naming rules
-foundations/shapes.html           quarter arc, square, chevron
-foundations/layout-spacing.html   page architecture, 8pt scale, the closing band
-components/service-chips.html     four services, four grounds, three states
-components/headline-block.html    eyebrow → display headline → standfirst
-components/action-cards.html      stacked instruction blocks
-components/location-block.html    Pomona and Monsey
-components/hours-table.html       divided columns, community calendar
-components/photo-frame.html       image plus opposing shape accents
-components/testimonial-card.html  Lev Listens
-components/footer-band.html       the navy band that ends every piece
-subbrands/womens-health.html      blush ground, magenta accent, pill service list
-assets/                           13 vector lockups and marks, SVG
-assets/source/                    the master Lev logos.ai — authority for colour and logo
-reference/index.html              the whole system as one self-contained page
-docs/                             the Brand Guidelines deck
+tokens.json                     canonical tokens: colour, type, spacing, radii, shadow
+tokens.css                      generated from tokens.json, plus @font-face rules
+styles.css                      link this one file: imports tokens.css + components/bundle.css
+fonts/                          Graphik + Martina Plantijn (see Fonts below)
+
+foundations/                    colour, typography, logo, shapes, layout & spacing
+guidelines/                     brand rules, mission & values, page architecture, shapes,
+                                iconography, illustration style, pattern run/repeat, stationery
+components/*.html               standalone specimen pages, one per component
+components/<Name>/              React component: README, props (.d.ts), live preview
+components/src/                 the .jsx sources
+components/bundle.js / .css     compiled components (window.LevFamilyHealthDesignSystem_985b4f)
+subbrands/womens-health.html    blush ground, magenta accent, pill service list
+
+ui_kits/ready-ads/              three full ad recreations: Summer Hours, HIB Alert, Women's Health
+templates/new-patient-welcome/  welcome letter (HTML + .docx) and trifold brochure
+ad-library.md                   patterns across the produced work, and where it breaks the rules
+assets/                         13 vector lockups and marks (SVG)
+assets/Ads, Signage, Collateral, Interiors   the 160 produced pieces
+assets/reference/               stationery, icon, illustration and pattern references
+assets/source/                  the master Lev logos.ai
+docs/                           the Brand Guidelines deck
+reference/index.html            the whole system as one self-contained page
+skill/SKILL.md                  Agent Skills definition for building with this system
 ```
 
-Every preview file is standalone HTML with its tokens inlined, and carries a first-line
-`<!-- @dsCard group="…" name="…" subtitle="…" -->` marker so the Design System pane builds its
-card index automatically.
+---
+
+## Brand identity
+
+**One practice.** Lev Family Health. **Two homes.** Monsey (Town Square Mall) and Pomona
+(Evergreen Uptown Mall). Locations are modifiers, never separate brands.
+
+**Who we are.** *Lev*: we bring heart to every interaction. *Family*: we treat patients like
+family. *Health*: clinical excellence before all else.
+
+**Mission.** Lev means heart, and that's the standard we hold ourselves to. Lev Family Health
+cares for families in Rockland County across every stage of life, from a child's first checkup
+through an adult's ongoing care. We care for mothers and children together, and we treat mind
+and body as one. We are one practice with two homes, in Monsey and Pomona. We treat every
+patient like family, which means we go the extra mile, we meet people where they are, and we
+don't turn anyone away.
+
+**Core values.**
+1. **Heart in every interaction.** Every call, every check-in, every visit.
+2. **Every patient is family.** If we wouldn't do it for our own, we don't do it here.
+3. **We meet patients where they are.** Culturally fluent, communally present, accountable.
+
+**Message order.** One practice for the whole family → mothers and children together → mind
+and body as one → two locations, same record → walk-in availability → insurance access.
+
+**Rules.** One name. One look. Primary care leads; walk-in is a convenience, not the headline.
+No wait-time promises, no superlatives, no clinical claims.
 
 ---
 
-## Loading it into Claude Design
+## Visual foundations
 
-This bundle was built outside an authorised Claude Design session, so it has not been pushed
-yet. Two ways in:
+- **Colour.** Cream `#F9F6DF` is the ground, never white. Navy `#091F3E` carries body text and
+  the closing band. Royal `#2A50A3` carries display headlines, chips and the chevron. Sky
+  `#55B7E7` carries shape accents and logo arcs. Black is for the wordmark only.
+- **Women's Health** runs its own colourway: blush `#F7CADD` ground, magenta `#C2336A` and pink
+  `#EE4385` accents, near-black display type. Launch pieces use a deeper pink ground
+  (`lev-wh-pink-ground` `#F7BEDF`); the reversed lockup sits on berry (`lev-wh-berry` `#B2347D`).
+  The master Lev Family Health lockup and navy band still close every piece.
+- **Type.** Martina Plantijn Light for display: sentence case, line-height .95, two to four
+  words per line, never bold, italic or caps. Graphik for everything else. Public-health alert
+  headlines are the one exception: Graphik Semibold, all caps.
+- **Layout.** Eyebrow → headline → standfirst → evidence → service chips → navy closing band.
+  8% page margin, band at 13% of page height, 8pt spacing scale.
+- **Shapes.** Quarter arc, square, chevron, lifted from the mark. Two per page at most, on
+  opposite corners, bleeding off the edge.
+- **No icons, no emoji.** Communication runs through type and the three shapes.
 
-**A. From a Claude Design session.** Open the Lev design-system project at claude.ai/design and
-use *Send to Claude Code Web*. That seeds the project into the workspace with design-system
-authorisation, and the bundle can be pushed straight in.
-
-**B. From a terminal Claude Code session.** Run `/design-login`, then `/design-sync` pointed at
-this folder. Files are pushed incrementally, one component at a time — never as a wholesale
-replace.
-
-Either way the target project must be created as a **design-system** project. That type is
-fixed at creation; pushing into a regular project will not convert it.
+Full detail lives in `foundations/`, `guidelines/` and each component's README.
 
 ---
 
-## One open item
+## Logo suite
 
-**A "Lev Health" descender is running in produced work and is not in the master file.** The
-logo suite carries two descenders — *Family Health* and *Women's Health*. Several ads in the
-Ready Ads folder close with a shortened *Lev Health* lockup, and at least one closes with the
-wordmark alone. Either the short lockup is added to the master file as a sanctioned tenth, or
-the ads are corrected to *Lev Family Health*. It should not stay in both states.
+Ten lockups are sanctioned: four Lev Family Health, five Lev Women's Health, and the short
+**Lev Health** lockup (wordmark with no descender, Family Health colourways), approved
+26 Aug 2026. Plus four marks. Clear space equals the chevron height on all sides; minimum
+width 1.25 in print / 140 px on screen.
+
+---
+
+## Open items
+
+1. **Lev Health lockup file.** Sanctioned as the tenth, but it is not in the master
+   `Lev logos.ai` and there is no SVG in `assets/`. Add it to the master file, then export.
+2. **Production fonts.** The files in `fonts/` are a Martina Plantijn trial cut and a Graphik
+   set marked personal use only. JAM holds the real licences; swap in the purchased files
+   before anything prints or ships. The Martina Plantijn trial is missing glyphs (the colon
+   among them).
+3. **Ad library conflicts.** Where produced work and the rules disagree, `ad-library.md`
+   lists the conflict. Until someone rules on it, follow the rule, not the ad.
+
+---
 
 ## Fonts
 
-Graphik (Commercial Type) and Martina Plantijn (Klim) are licensed to JAM. The previews in this
-bundle fall back to Figtree and Spectral so they render anywhere — install the licensed files
-for anything that ships.
+Graphik (Commercial Type) and Martina Plantijn (Klim Type Foundry) are licensed to JAM.
+`tokens.css` loads the files in `fonts/`; Figtree and Spectral are fallbacks only.

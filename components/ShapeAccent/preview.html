@@ -1,0 +1,16 @@
+<!-- @dsCard group="Components" height=160 subtitle="Standalone arc / square / chevron primitive" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ShapeAccent — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'flex', gap: 20 } },
+    h(L.ShapeAccent, { shape: 'arc', color: 'sky', size: 90 }),
+    h(L.ShapeAccent, { shape: 'square', color: 'royal', size: 90 }),
+    h(L.ShapeAccent, { shape: 'chevron', color: 'royal', size: 90 })
+  ));
+</script>
+</body>
+</html>

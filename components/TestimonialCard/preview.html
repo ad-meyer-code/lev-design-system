@@ -1,0 +1,15 @@
+<!-- @dsCard group="Components" height=280 subtitle="Staggered, initials-only patient quotes" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>TestimonialCard — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'flex', flexDirection: 'column', gap: 16 } },
+    h(L.TestimonialCard, { quote: 'My baby was never so calm before. The doctor was amazing, the place was beautiful, and the support made everything so much easier', initials: 'B. T.', timestamp: ' 1 Week ago' }),
+    h(L.TestimonialCard, { quote: 'I felt like someone was really listening. They helped me get the right care for my child, and the whole visit felt calm, warm, and easy', initials: 'SH. N.', timestamp: ' 2 Days ago', offset: true })
+  ));
+</script>
+</body>
+</html>

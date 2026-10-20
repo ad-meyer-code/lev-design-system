@@ -1,0 +1,18 @@
+<!-- @dsCard group="Components" height=260 subtitle="Four columns, Motzei Shabbos gets its own" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>HoursTable — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  function two(a, b) { return h(React.Fragment, null, a, h('br'), b); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h(L.HoursTable, { subtitle: 'Now Open With Convenient', title: 'Extended Summer Hours', columns: [
+    { day: 'Sunday', hours: two('11:00 am', 'till 9:00 pm') },
+    { day: 'Mon – Thur', hours: two('9:00 am', 'till 9:00 pm') },
+    { day: 'Friday', hours: two('9:00 am', 'till 5:00 pm') },
+    { day: 'Motzei Shabbos', hours: two('From zman', 'till 12:00 am') }
+  ] }));
+</script>
+</body>
+</html>

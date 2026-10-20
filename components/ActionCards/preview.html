@@ -1,0 +1,15 @@
+<!-- @dsCard group="Components" height=300 subtitle="Alert (navy) and on-cream variants" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ActionCards — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(L.ActionCards, { onDark: true, intro: 'What parents should do now:', items: ["Check your child's vaccine records", 'Make sure HIB shots are up to date', 'Watch for symptoms like high fever, severe sore throat, or trouble breathing'], style: { marginBottom: 24 } }),
+    h(L.ActionCards, { items: ['Adult Primary', 'Family Care', 'Pediatrics'] })
+  ));
+</script>
+</body>
+</html>

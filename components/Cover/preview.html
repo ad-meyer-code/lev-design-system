@@ -1,0 +1,68 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lev Family Health</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--lev-cream); color:var(--lev-ink); font-family:var(--lev-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .navy { fill:var(--lev-navy); }
+  .royal { fill:var(--lev-royal); }
+  .sky { fill:var(--lev-sky); }
+  .butter { fill:var(--lev-butter); }
+  .words { position:absolute; left:var(--lev-s6); bottom:var(--lev-s6); max-width:440px; }
+  .name { margin:0; font-family:var(--lev-display); font-weight:300; font-size:80px; line-height:.95; letter-spacing:var(--lev-ls-display); color:var(--lev-ink); }
+  .tag { margin:var(--lev-s2) 0 0 2px; font-size:14px; line-height:20px; color:var(--lev-ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      lev-navy 224×304 slab bleeding off the top and right (the anchor, largest) · lev-royal 96×96 square (the voice) · lev-sky 128 quarter arc (the motion) · lev-butter 96×112 (the one tint) — ≈42% of 960×288
+  arrangement one tall navy slab with satellites, every bottom flush with the edge as the closing band sits on the page foot; lev-s4 gutters
+  pattern     literal motif, from the README's "three shapes only, lifted from the logo mark" and the Run & Repeat pattern ("rings-in-squares and squares-in-rings on navy, in royal and sky"): royal squares and sky quarter arcs alternating in a checker inside the navy slab, 24 units
+  scales      gutters lev-s4 (16); pattern pitch lev-s7 (48), unit lev-s6 (32), inset lev-s4; satellite sides lev-s9 (96) and lev-s7 multiples; corners square (shapes are never rounded except the arc)
+-->
+<path class="sky" d="M144 288 H16 A128 128 0 0 1 144 160 Z"/>
+<rect class="royal" x="160" y="64" width="96" height="96"/>
+<rect class="butter" x="160" y="176" width="96" height="112"/>
+<rect class="navy" x="272" y="-16" width="224" height="304"/>
+<rect class="royal" x="288" y="16" width="32" height="32"/>
+<path class="sky" d="M320 96 H288 A32 32 0 0 1 320 64 Z"/>
+<rect class="royal" x="288" y="112" width="32" height="32"/>
+<path class="sky" d="M320 192 H288 A32 32 0 0 1 320 160 Z"/>
+<rect class="royal" x="288" y="208" width="32" height="32"/>
+<path class="sky" d="M320 288 H288 A32 32 0 0 1 320 256 Z"/>
+<path class="sky" d="M368 48 H336 A32 32 0 0 1 368 16 Z"/>
+<rect class="royal" x="336" y="64" width="32" height="32"/>
+<path class="sky" d="M368 144 H336 A32 32 0 0 1 368 112 Z"/>
+<rect class="royal" x="336" y="160" width="32" height="32"/>
+<path class="sky" d="M368 240 H336 A32 32 0 0 1 368 208 Z"/>
+<rect class="royal" x="336" y="256" width="32" height="32"/>
+<rect class="royal" x="384" y="16" width="32" height="32"/>
+<path class="sky" d="M416 96 H384 A32 32 0 0 1 416 64 Z"/>
+<rect class="royal" x="384" y="112" width="32" height="32"/>
+<path class="sky" d="M416 192 H384 A32 32 0 0 1 416 160 Z"/>
+<rect class="royal" x="384" y="208" width="32" height="32"/>
+<path class="sky" d="M416 288 H384 A32 32 0 0 1 416 256 Z"/>
+<path class="sky" d="M464 48 H432 A32 32 0 0 1 464 16 Z"/>
+<rect class="royal" x="432" y="64" width="32" height="32"/>
+<path class="sky" d="M464 144 H432 A32 32 0 0 1 464 112 Z"/>
+<rect class="royal" x="432" y="160" width="32" height="32"/>
+<path class="sky" d="M464 240 H432 A32 32 0 0 1 464 208 Z"/>
+<rect class="royal" x="432" y="256" width="32" height="32"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Lev Family<br>Health</h1>
+<p class="tag">Your Health Is Our Lev.</p>
+</div>
+</div>
+</body>
+</html>

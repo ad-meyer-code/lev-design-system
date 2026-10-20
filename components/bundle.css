@@ -1,0 +1,18 @@
+/* Lev Family Health — loaded after tokens.css. Colours, type sizes, spacing, radii, line heights,
+   tracking and the @font-face rules now live in tokens.json (the old sheets are kept whole under
+   archived/tokens/). What stays here has no place in tokens.json under its own --name. */
+
+/* Type families are licensed to JAM (Graphik — Commercial Type; Martina Plantijn — Klim).
+   Fallbacks below (Figtree, Spectral) render this preview and any throwaway prototype —
+   swap in the licensed files for anything that ships. See README "Fonts" note. */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Spectral:wght@200;300;400&display=swap');
+
+:root{
+  /* The components read these names; they point at the family stacks in tokens.json. */
+  --lev-display:var(--font-display);
+  --lev-sans:var(--font-sans);
+
+  --lev-measure:62ch;
+  --lev-logo-clearspace:1;
+  --lev-logo-min-print:1.25in;
+}

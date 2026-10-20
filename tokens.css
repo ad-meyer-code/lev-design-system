@@ -1,81 +1,93 @@
-/* ==========================================================================
-   Lev Family Health — Design Tokens
-
-   Colour and logo values are read from the master vector file (Lev logos.ai,
-   Illustrator 30.6, 1 Jul 2026) — that file is the authority.
-   Type, scale, spacing and layout are measured off the Ready Ads library.
-   Values marked "ad-derived" appear in produced work but not in the master file.
-   ========================================================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Spectral:wght@200;300;400&display=swap');
-
-:root {
-  /* ---- Core palette — from the master vector file --------------------- */
-  --lev-navy:        #091F3E;  /* primary dark ground: closing band, alerts  */
-  --lev-royal:       #2A50A3;  /* logo chevron, display headlines, chips     */
-  --lev-sky:         #55B7E7;  /* logo arcs, shape accents, secondary chips  */
-  --lev-cream:       #F9F6DF;  /* PRIMARY light ground — never plain white   */
-  --lev-black:       #000000;  /* the wordmark. Not navy.                    */
-  --lev-white:       #FFFFFF;  /* cards floating on cream only               */
-
-  /* ---- Ad-derived tints ----------------------------------------------- */
-  --lev-royal-alt:   #37519E;  /* card fill on navy, where royal goes flat   */
-  --lev-butter:      #FEF0C9;  /* pediatric / camp seasonal ground           */
-
-  /* ---- Sub-brand: Women's Health — from the master vector file --------- */
-  --lev-wh-pink:      #EE4385; /* chevron, figure head and heart             */
-  --lev-wh-pink-lt:   #F38CB4; /* light chevron variant, reversed figure     */
-  --lev-wh-magenta:   #C2336A; /* arcs, "Women's Health" descender           */
-  --lev-wh-magenta-d: #BD386D; /* reversed ground                            */
-  --lev-wh-plum:      #802148; /* deep wordmark variant                      */
-  --lev-wh-blush:     #F7CADD; /* ad-derived: Women's Health page ground     */
-  --lev-wh-ink:       #1A0A12; /* ad-derived: display type on blush          */
-
-  /* ---- Text ------------------------------------------------------------ */
-  --lev-ink:         #091F3E;  /* body on light grounds                      */
-  --lev-ink-muted:   #46587A;  /* secondary body on light                    */
-  --lev-on-dark:     #F9F6DF;  /* body on navy                               */
-  --lev-on-dark-mut: #9FB4D4;  /* secondary body on navy                     */
-
-  /* ---- Type families --------------------------------------------------- */
-  /* Licensed to JAM. Fallbacks are preview-only. */
-  --lev-display: 'Martina Plantijn', 'Spectral', Georgia, 'Times New Roman', serif;
-  --lev-sans:    'Graphik', 'Graphik Web', 'Figtree', 'Inter', system-ui, sans-serif;
-
-  /* ---- Type scale (print ad at 8.5x11in / web equivalent) -------------- */
-  --lev-t-display-xl: clamp(3.5rem, 9vw, 7rem);   /* Martina Light, lh .95  */
-  --lev-t-display-l:  clamp(2.75rem, 6vw, 4.5rem);
-  --lev-t-display-m:  clamp(2rem, 4vw, 2.75rem);
-  --lev-t-alert:      clamp(3rem, 8vw, 6rem);     /* Graphik Semibold CAPS  */
-  --lev-t-heading:    1.5rem;                     /* Graphik Semibold       */
-  --lev-t-eyebrow:    0.8125rem;                  /* Graphik Semibold, .12em */
-  --lev-t-body-l:     1.125rem;
-  --lev-t-body:       1rem;
-  --lev-t-body-s:     0.875rem;
-  --lev-t-caption:    0.75rem;
-
-  --lev-lh-display:   0.95;
-  --lev-lh-body:      1.45;
-  --lev-ls-eyebrow:   0.12em;
-  --lev-ls-display:   -0.01em;
-
-  /* ---- Spacing (8pt base) ---------------------------------------------- */
-  --lev-s1: 4px;   --lev-s2: 8px;   --lev-s3: 12px;  --lev-s4: 16px;
-  --lev-s5: 24px;  --lev-s6: 32px;  --lev-s7: 48px;  --lev-s8: 64px;
-  --lev-s9: 96px;
-
-  /* ---- Radii ----------------------------------------------------------- */
-  --lev-r-chip:  6px;    /* service chips — square-ish, not pill            */
-  --lev-r-pill:  999px;  /* Women's Health service list only                */
-  --lev-r-card:  10px;
-  --lev-r-photo: 4px;
-
-  /* ---- Layout ---------------------------------------------------------- */
-  --lev-margin:  8%;     /* page margin on print ads                        */
-  --lev-band:    13%;    /* navy footer band height as % of page            */
-  --lev-measure: 62ch;   /* max body measure                                */
-
-  /* ---- Logo ------------------------------------------------------------ */
-  --lev-logo-clearspace: 1;    /* multiplier on chevron height, all sides   */
-  --lev-logo-min-print:  1.25in;
+/* Lev Family Health Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --lev-navy: #091f3e;
+  --lev-royal: #2a50a3;
+  --lev-sky: #55b7e7;
+  --lev-cream: #f9f6df;
+  --lev-black: #000000;
+  --lev-white: #ffffff;
+  --lev-royal-alt: #37519e;
+  --lev-butter: #fef0c9;
+  --lev-wh-pink: #ee4385;
+  --lev-wh-pink-lt: #f38cb4;
+  --lev-wh-magenta: #c2336a;
+  --lev-wh-magenta-d: #bd386d;
+  --lev-wh-plum: #802148;
+  --lev-wh-blush: #f7cadd;
+  --lev-wh-ink: #1a0a12;
+  --lev-ink: #091f3e;
+  --lev-ink-muted: #46587a;
+  --lev-on-dark: #f9f6df;
+  --lev-on-dark-mut: #9fb4d4;
+  --lev-shadow-card: 0 1px 3px rgba(9,31,62,.06);
 }
+:root {
+  --lev-s1: 4px;
+  --lev-s2: 8px;
+  --lev-s3: 12px;
+  --lev-s4: 16px;
+  --lev-s5: 24px;
+  --lev-s6: 32px;
+  --lev-s7: 48px;
+  --lev-s8: 64px;
+  --lev-s9: 96px;
+  --lev-margin: 8%;
+  --lev-band: 13%;
+  --lev-r-chip: 6px;
+  --lev-r-pill: 999px;
+  --lev-r-card: 10px;
+  --lev-r-photo: 4px;
+  --lev-t-display-xl: clamp(3.5rem,9vw,7rem);
+  --lev-t-display-l: clamp(2.75rem,6vw,4.5rem);
+  --lev-t-display-m: clamp(2rem,4vw,2.75rem);
+  --lev-t-alert: clamp(3rem,8vw,6rem);
+  --lev-t-heading: 1.5rem;
+  --lev-t-eyebrow: 0.8125rem;
+  --lev-t-body-l: 1.125rem;
+  --lev-t-body: 1rem;
+  --lev-t-body-s: 0.875rem;
+  --lev-t-caption: 0.75rem;
+  --lev-lh-display: 0.95;
+  --lev-lh-body: 1.45;
+  --lev-ls-eyebrow: 0.12em;
+  --lev-ls-display: -0.01em;
+  --font-display: "Martina Plantijn", "Spectral", Georgia, "Times New Roman", serif;
+  --font-sans: "Graphik", "Graphik Web", "Figtree", "Inter", system-ui, sans-serif;
+}
+.display-xl { font-family: var(--font-display); font-size: 7rem; line-height: 0.95; font-weight: 300; letter-spacing: -0.01em; }
+.display-l { font-family: var(--font-display); font-size: 4.5rem; line-height: 0.95; font-weight: 300; letter-spacing: -0.01em; }
+.display-m { font-family: var(--font-display); font-size: 2.75rem; line-height: 0.95; font-weight: 300; letter-spacing: -0.01em; }
+.alert { font-family: var(--font-sans); font-size: 6rem; line-height: 0.92; font-weight: 600; letter-spacing: -0.01em; }
+.eyebrow { font-family: var(--font-sans); font-size: 0.8125rem; line-height: 1; font-weight: 600; letter-spacing: 0.12em; }
+.heading { font-family: var(--font-sans); font-size: 1.5rem; line-height: 1.2; font-weight: 600; }
+.body-l { font-family: var(--font-sans); font-size: 1.125rem; line-height: 1.45; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 1rem; line-height: 1.45; font-weight: 400; }
+.contact { font-family: var(--font-sans); font-size: 0.875rem; line-height: 1.4; font-weight: 500; }
+.body-s { font-family: var(--font-sans); font-size: 0.875rem; line-height: 1.5; font-weight: 400; }
+.caption { font-family: var(--font-sans); font-size: 0.75rem; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Thin.otf") format("opentype"); font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-ThinItalic.otf") format("opentype"); font-weight: 100; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Extralight.otf") format("opentype"); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-ExtralightItalic.otf") format("opentype"); font-weight: 200; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Light.otf") format("opentype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-LightItalic.otf") format("opentype"); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-RegularItalic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-MediumItalic.otf") format("opentype"); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Semibold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-SemiboldItalic.otf") format("opentype"); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-BoldItalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-Black.otf") format("opentype"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Graphik"; src: url("fonts/Graphik-BlackItalic.otf") format("opentype"); font-weight: 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-Light.otf") format("opentype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-LightItalic.otf") format("opentype"); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-Italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-MediumItalic.otf") format("opentype"); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-BoldItalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-Black.otf") format("opentype"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Martina Plantijn"; src: url("fonts/MartinaPlantijn-BlackItalic.otf") format("opentype"); font-weight: 900; font-style: italic; font-display: swap; }

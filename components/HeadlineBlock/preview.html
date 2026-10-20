@@ -1,0 +1,16 @@
+<!-- @dsCard group="Components" height=300 subtitle="Left and centred variants" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>HeadlineBlock — preview</title></head>
+<body style="margin:0">
+<div id="root" style="box-sizing:border-box;font-family:var(--lev-sans);background:var(--lev-cream);padding:20px"></div>
+<script>
+  var L = window.LevFamilyHealthDesignSystem_985b4f, h = React.createElement;
+  var pane = { border: '1px solid rgba(9,31,62,.12)', borderRadius: 10, padding: '28px 24px', marginBottom: 16 };
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('div', { style: pane }, h(L.HeadlineBlock, { eyebrow: 'A Voch of Care!', headline: h(React.Fragment, null, 'Open Motzei Shabbos', h('br'), 'till 12:00 am'), standfirst: 'Start your week with the care your family needs at our brand-new Monsey location.' })),
+    h('div', { style: pane }, h(L.HeadlineBlock, { align: 'center', headline: h(React.Fragment, null, 'Your Health Is', h('br'), 'Our Lev'), standfirst: "For adults who want trusted care for today's concerns, and continued support for what comes next." }))
+  ));
+</script>
+</body>
+</html>
